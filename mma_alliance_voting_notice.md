@@ -4042,3 +4042,13 @@ https://m.cafe.daum.net/rescenestream
 
 활동 주 이후에 추가 점수를 받을 수 있는 좋은 방법 중 하나이니 뮤비 스트리밍 꾸준히 해 주세요🙏🏻
 🎬 매일매일 뮤직비디오 스트리밍 ✔️ 무료로 손쉽게 음악방송 점수 얻기! 3주차 음악방송부터는 음반 점수가 상대적으로 적습니다. 1위 도전을 위해서는 뮤직비디오 등 부가적인 점수를 획득하는것이 중요합니다!! 🪽 With 뮤비 보기 https://youtu.be/pey3E47eSc8?si=4GpPYnGZsWJOiRsE 조회수가 15분마다 한번씩
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2026-11-30 03:41)
+MINAMI HBD 📸🎂
+
+🔗 https://bit.ly/4AQ2l5o
+
+#HAPPY_MINAMI_DAY
+#MINAMI #미나미 #ミナミ
+<p><a href="https://pbs.twimg.com/media/HYL1cMhbAAE_RWP.jpg?name=orig"><img src="https://pbs.twimg.com/media/HYL1cMhbAAE_RWP.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
