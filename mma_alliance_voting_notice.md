@@ -4052,3 +4052,103 @@ MINAMI HBD 📸🎂
 #HAPPY_MINAMI_DAY
 #MINAMI #미나미 #ミナミ
 <p><a href="https://pbs.twimg.com/media/HYL1cMhbAAE_RWP.jpg?name=orig"><img src="https://pbs.twimg.com/media/HYL1cMhbAAE_RWP.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2026-12-01 11:11)
+📢 [973회] 음악중심 사전 투표
+
+➖앱 투표
+
+📱 뮤니버스(Muniverse)
+🗓️ ~ 12/03 (목) 11:00 (KST)
+🗳️ GLOBAL Pre-Voting (무제한 투표 : 1표 당 애드루미 5)
+🔗 https://www.muniverse.io/votes/07124894-e0bd-49ea-bc2d-f74d471fabe5
+
+📱 뮤빗(Mubeat)
+🗓️ ~ 12/03 (목) 11:00 (KST)
+🗳️ GLOBAL Pre-Voting (무제한 투표 : 1표 당 하트비트 3)
+🔗 https://mubeat.applink.info/RrzY3ErSPX
+
+━━━━━━━━━━━━━━
+
+🚨 이번 사전투표는 두 앱 모두 1위를 목표로 총력을 다합니다
+
+이번 주 음악중심은 충분히 1위를 노려볼 수 있는 상황입니다
+
+다만 최종 집계 결과와 경쟁팀의 화력에 따라 결과가 어떻게 달라질지 알 수 없으며, 단 50점의 차이로도 1위의 향방이 결정될 수 있습니다
+
+✅ 지금 당장 재화를 사용하지 마시고, 마감 직전까지 최대한 많은 재화를 확보해 주세요
+
+✅ 실시간 투표에 필요한 재화를 제외한 모든 재화를 마감 직전에 집중적으로 쏟아부어 주시기 바랍니다 🔥
+
+✅ 룰렛을 돌려 환전하는 시간이 꽤 걸리니 재화 충전 및 환전은 반드시 미리 완료해 주세요!
+
+☑️뮤니버스 재화충전(웹)
+https://muniverse.io/store
+골드루미 충전 - 룰렛 돌려 애드루미로 환전
+
+☑️뮤빗 재화충전(웹)
+https://mubeat.tv/starbeat-purchase
+스타비트 충전 - 룰렛 돌려 하트비트로 환전
+
+☑️뮤빗, 뮤니버스 2개의 앱에서 진행 후 점수 합산
+➖차등점수제: 1위 500점 | 2위 450점 | 3위 400점 - 고정 점수
+
+미리 선정된 시청자위원회 투표 점수를 앱 투표 점수에 합산
+➖비율점수제: 1위 500점, 2위부터는 점유 비율로 점수 받음
+
+━━━━━━━━━━━━━━
+
+1위 가능성이 있다는 것이 결코 1위를 보장하는 것은 아닙니다
+
+이번 주는 어느 하나의 점수도 포기할 수 없습니다
+
+다시 찾아온 기회를 놓치지 않도록 리마인 여러분의 모든 화력을 마감 직전에 집중해 주시기 바랍니다🔥
+
+#RESCENE #리센느 #PULSE
+<p><a href="https://pbs.twimg.com/media/HYcWxYQboAEyASa.jpg?name=orig"><img src="https://pbs.twimg.com/media/HYcWxYQboAEyASa.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2026-12-01 11:11)
+📢이번 주 토요일 음악중심 실시간 투표가 너무너무 중요합니다!!
+
+최대한 뮤빗 다계정 및 계정 당 실시간투표권 구매용 150 하트비트 충전해두면 든든해요🔥
+
+뮤니버스 다계정도 준비 해 주세요
+
+리마인들을 위해 열심히 노력하는 리센느에게 다시 한번 음악방송 1위라는 행복을 전할수있도록 노력 해 봅시다💪🏻
+
+#RESCENE #리센느 #PULSE 
+#원이 #리브 #미나미 #메이 #제나
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2026-12-01 11:11)
+2026 b.stage Awards
+FLO 응원하기상 이벤트🏆💙
+
+#응원하기 로 최애 아티스트 노래 듣고,
+파르나스 광고를 선물하세요!
+
+✔️ 참여 방법
+FLO ‘응원하기’에서 좋아하는 아티스트의 노래를 들으면 자동 참여 완료
+
+🎁 수상 혜택
+< 1~3위 공통 혜택 >
+- 파르나스 미디어 타워 광고 (선릉&잠실 방면 / 2027.01.16 ~ 2027.01.29)
+< 1위 추가 혜택 >
+- 비스테이지 앱 홈 배너
+- FLO 응원하기 플레이리스트 (응원권 1만 개)
+
+📅 이벤트 기간: ~12/20
+*수상자 발표: 12/28
+
+‘응원하기’란?
+내가 구매한 응원 플리로 친구들은 이용권 없이도 함께 청취하며 아티스트를 응원할 수 있어요.
+그리고 FLO 응원하기로 참여 시 주요 차트 및 음악방송 순위에 반영돼요.
+*자세한 내용은 FLO 앱에서 확인해 주세요.
+
+#플로 #FLO #플로응원하기 #스트리밍인증
+<p><a href="https://pbs.twimg.com/media/HYasA_NagAAXCHL.jpg?name=orig"><img src="https://pbs.twimg.com/media/HYasA_NagAAXCHL.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+<p><a href="https://pbs.twimg.com/media/HYasE9NbMAA_LxT.jpg?name=orig"><img src="https://pbs.twimg.com/media/HYasE9NbMAA_LxT.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+<p><a href="https://pbs.twimg.com/media/HYasMWrbwAA6sQj.jpg?name=orig"><img src="https://pbs.twimg.com/media/HYasMWrbwAA6sQj.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+<p><a href="https://pbs.twimg.com/media/HYasNuya8AA8Rb3.jpg?name=orig"><img src="https://pbs.twimg.com/media/HYasNuya8AA8Rb3.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
