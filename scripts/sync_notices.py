@@ -448,7 +448,7 @@ def parse_date_from_text(text, default_date_str=None):
         return exp.strftime("%Y-%m-%dT%H:%M:%S"), f"~{target_hr:02d}:00까지"
 
     # 3. 초단기 번개 공지 키워드 (스밍 리셋, 참여 대기 등 -> 기본 2시간 수명)
-    flash_kws = ["리셋", "대기", "정각", "게릴라", "잠시 후", "지금부터"]
+    flash_kws = ["리셋", "대기", "정각", "게릴라", "잠시 후", "지금부터", "실시간 투표", "실시간투표", "문자투표", "생방송"]
     if any(k in text for k in flash_kws):
         exp = now + timedelta(hours=2)
         return exp.strftime("%Y-%m-%dT%H:%M:%S"), f"~{exp.strftime('%H:%M')} (번개)"
@@ -465,7 +465,7 @@ def parse_date_from_text(text, default_date_str=None):
 
 STRICT_BLACKLIST = [
     "모금", "계좌", "후원", "기부", "입금", "헬퍼", "일손", "아이디 회수", "회수하셔서",
-    "절실합니다", "도와주세요", "공동구매", "초동", "판매증명서", "당첨되신", "CONCEPT PHOTO", "OUT NOW", "수상했습니다", "Beyond the Studio", "Animated MV"
+    "절실합니다", "도와주세요", "공동구매", "초동", "판매증명서", "당첨되신", "CONCEPT PHOTO", "OUT NOW", "수상했습니다", "Beyond the Studio", "Animated MV", "HBD", "HAPPY BIRTHDAY", "생일", "축하드립니다"
 ]
 
 GUIDE_BLACKLIST = [
@@ -560,8 +560,8 @@ def parse_rule_based_actions(tweet_text):
             ]
         })
 
-    # 3) MBC 쇼! 음악중심 (뮤빗 & 뮤니버스)
-    if "음악중심" in tweet_text and ("사전투표" in tweet_text or "뮤빗" in tweet_text or "뮤니버스" in tweet_text or "음중" in tweet_text):
+    # 3) MBC 쇼! 음악중심 (뮤빗 & 뮤니버스 사전투표만 - 실시간 생방 문자투표 제외)
+    if "음악중심" in tweet_text and ("사전투표" in tweet_text or "사전 투표" in tweet_text):
         end_date, badge_deadline = parse_date_from_text(tweet_text, "2026-11-12T11:00:00")
         cards.append({
             "id": "music-core-vote",
@@ -761,12 +761,13 @@ def generate_fallback_card(tweet_text, image_urls=None):
     has_action_kw = any(k in tweet_text for k in action_keywords)
     has_images = bool(image_urls)
 
-    # 텍스트에 키워드가 없더라도 이미지가 첨부되어 있으면 공지로 간주하여 보존
-    if not has_action_kw and not has_images:
+    # 행동 키워드가 전혀 없는 단순 사진(생일/셀카 등)은 카드로 생성하지 않음
+    if not has_action_kw:
         return None
 
-    # 트윗 텍스트 해시로 고유 ID 생성
-    seed_str = (tweet_text + ("_" + image_urls[0] if image_urls else "")).encode('utf-8')
+    # 공백/줄바꿈을 정규화한 트윗 텍스트 해시로 고유 ID 생성 (중복 생성 방지)
+    norm_txt = re.sub(r'\s+', '', tweet_text)[:120]
+    seed_str = norm_txt.encode('utf-8')
     hash_id = hashlib.md5(seed_str).hexdigest()[:8]
     card_id = f"notice-{hash_id}"
 
