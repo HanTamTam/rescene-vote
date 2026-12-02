@@ -4152,3 +4152,28 @@ FLO ‘응원하기’에서 좋아하는 아티스트의 노래를 들으면 �
 <p><a href="https://pbs.twimg.com/media/HYasE9NbMAA_LxT.jpg?name=orig"><img src="https://pbs.twimg.com/media/HYasE9NbMAA_LxT.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
 <p><a href="https://pbs.twimg.com/media/HYasMWrbwAA6sQj.jpg?name=orig"><img src="https://pbs.twimg.com/media/HYasMWrbwAA6sQj.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
 <p><a href="https://pbs.twimg.com/media/HYasNuya8AA8Rb3.jpg?name=orig"><img src="https://pbs.twimg.com/media/HYasNuya8AA8Rb3.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2026-12-02 11:21)
+리센느 🤝🏻 온앤오프 연합 안내  🔥
+
+━━━━━━━━━━━━━━━━
+
+리마인 ➡️ 퓨즈  :
+· 온앤오프의 'White'  멜론 스트리밍
+🗓️  12/2(수) ~ 12/15(화)
+
+━━━━━━━━━━━━━━━━
+
+퓨즈 ➡️ 리마인
+· 쇼! 음악중심 실시간 투표 '리센느' 투표
+🗓️ 12/5(토) 15:30 ~ 생방송 종료 시
+📱투표 앱 : 뮤빗 / 뮤니버스 / 문자 #0505
+
+✔️인증 방법(택 1)
+➖연합 기간 내 23시, 24시 일 2회 리센느 음원총공팀 뮤직웨이브에 모여 연합팀 곡 같이 듣기(발매일인 12월 2일에는 발매 시간인 저녁 6시에 추가로 1회 재생됩니다🔥)
+➖ 연합 스트리밍 시간에 참여를 못하실 경우 개인적으로 스밍인증짤 만들어 #리마인X퓨즈 해시태그 이용 X에 인증글 쓰기
+
+━━━━━━━━━━━━━━━━
+
+#RESCENE #리센느 #PULSE
