@@ -447,6 +447,13 @@ def parse_date_from_text(text, default_date_str=None):
             exp += timedelta(days=1)
         return exp.strftime("%Y-%m-%dT%H:%M:%S"), f"~{target_hr:02d}:00까지"
 
+    # 3-0. 음중 생방 실시간 투표가 목/금/토(16:30 이전)에 공지된 경우 이번 주 토요일 16:30까지 유지
+    if ("음악중심" in text or "음중" in text) and any(k in text for k in ["실시간 투표", "실시간투표", "문자투표", "생방"]):
+        days_to_sat = (5 - now.weekday()) % 7
+        sat_dt = (now + timedelta(days=days_to_sat)).replace(hour=16, minute=30, second=0)
+        if sat_dt > now:
+            return sat_dt.strftime("%Y-%m-%dT%H:%M:%S"), f"~{sat_dt.strftime('%m/%d')} 16:30 (음중 생방)"
+
     # 3. 초단기 번개 공지 키워드 (스밍 리셋, 참여 대기 등 -> 기본 2시간 수명)
     flash_kws = ["리셋", "대기", "정각", "게릴라", "잠시 후", "지금부터", "실시간 투표", "실시간투표", "문자투표", "생방송"]
     if any(k in text for k in flash_kws):
@@ -465,7 +472,7 @@ def parse_date_from_text(text, default_date_str=None):
 
 STRICT_BLACKLIST = [
     "모금", "계좌", "후원", "기부", "입금", "헬퍼", "일손", "아이디 회수", "회수하셔서",
-    "절실합니다", "도와주세요", "공동구매", "초동", "판매증명서", "당첨되신", "CONCEPT PHOTO", "OUT NOW", "수상했습니다", "Beyond the Studio", "Animated MV", "HBD", "HAPPY BIRTHDAY", "생일", "축하드립니다"
+    "절실합니다", "도와주세요", "공동구매", "초동", "판매증명서", "당첨되신", "CONCEPT PHOTO", "OUT NOW", "수상했습니다", "Beyond the Studio", "Animated MV", "HBD", "HAPPY BIRTHDAY", "생일", "축하드립니다", "정산내역", "정산 내역"
 ]
 
 GUIDE_BLACKLIST = [
