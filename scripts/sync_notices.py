@@ -475,6 +475,18 @@ STRICT_BLACKLIST = [
     "절실합니다", "도와주세요", "공동구매", "초동", "판매증명서", "당첨되신", "CONCEPT PHOTO", "OUT NOW", "수상했습니다", "Beyond the Studio", "Animated MV", "HBD", "HAPPY BIRTHDAY", "생일", "축하드립니다", "정산내역", "정산 내역"
 ]
 
+CONSOLIDATED_CORE_KEYWORDS = [
+    ("hma-2026", ["한터 뮤직 어워즈", "한터 뮤직 어워드", "후즈팬덤상", "#HMA2026", "득표수 상위 16팀"]),
+    ("mbc-couple-2026", ["MBC 방송연예대상 베스트커플상"]),
+    ("higher-yearly-fairy-2026", ["하이어 재화 사용 관련 안내", "하이어 연간 엔딩 요정", "가요대전 30th' 방청권"]),
+]
+
+def is_consolidated_into_core(tweet_text):
+    for core_id, kws in CONSOLIDATED_CORE_KEYWORDS:
+        if any(k in tweet_text for k in kws):
+            return core_id
+    return None
+
 GUIDE_BLACKLIST = [
     "음악나누기", "FLO 응원하기", "뮤빗/ 하이어", "뮤빗/하이어", "카카오뮤직",
     "스트리밍을 가장 간편하게", "권장 스트리밍", "숏폼 제작", "틱톡 업로드",
@@ -764,6 +776,10 @@ def generate_fallback_card(tweet_text, image_urls=None):
     if is_strict_blacklisted(tweet_text) or is_duplicate_guide(tweet_text):
         print(f"🚫 [필터링 제외] 모금/헬퍼/중복가이드/운영 공지 제외: {tweet_text[:30]}...")
         return None
+    core_match = is_consolidated_into_core(tweet_text)
+    if core_match:
+        print(f"⏭️ [핵심 카드 통합됨] 기존 카드({core_match})로 이미 정리된 공지 스킵: {tweet_text[:30]}...")
+        return None
     action_keywords = ["총공", "투표", "스밍", "다운", "해시태그", "인증", "신청", "1위", "생방", "가이드", "편성표"]
     has_action_kw = any(k in tweet_text for k in action_keywords)
     has_images = bool(image_urls)
@@ -779,7 +795,8 @@ def generate_fallback_card(tweet_text, image_urls=None):
     card_id = f"notice-{hash_id}"
 
     lines = [l.strip() for l in tweet_text.strip().split("\n") if l.strip()]
-    first_line = lines[0][:35] if lines else ("리센느 총공팀 공지 안내" if has_images else "리센느 총공 공지")
+    raw_first = lines[0][:35] if lines else ("리센느 총공팀 공지 안내" if has_images else "리센느 총공 공지")
+    first_line = re.sub(r'^[📢❣️🚨✨🔥\s]+', '', raw_first).strip() or raw_first
 
     end_date, badge_deadline = parse_date_from_text(tweet_text, (datetime.now() + timedelta(days=2)).strftime("%Y-%m-%dT23:59:59"))
     try:
