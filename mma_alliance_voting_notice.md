@@ -5019,3 +5019,85 @@ S2U ❤️ Hearts2Hearts @Hearts2Hearts
 
 #RESCENE #리센느
 #원이 #리브 #미나미 #메이 #제나
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2026-12-19 09:03)
+📢 리센느 데뷔 1000일 기념 실트 총공 사전 안내
+
+리센느와 리마인이 함께 써 내려온 천 개의 장면, 그 특별한 하루를 기념하기 위해 X 실시간 트렌드 총공을 진행합니다 💐
+
+🗓 12월 20일 (일) 21:00 (KST)
+
+✅ 사전 준비 사항
+
+• X(구 트위터) 계정 미리 생성하기
+• 비공개 계정은 공개 계정으로 전환하기
+• 이메일 인증 및 프로필 설정하기
+• 게시글 작성, 좋아요, 리트윗 등 미리 활동하기
+• 본인의 게시글이 X 검색 결과에 정상적으로 노출되는지 확인하기
+
+✅ 총공 참여 방법
+
+• 두 해시태그를 모두 넣고 앞뒤로 10자 이상 작성
+• 사진·영상·이모티콘·특수문자·숫자·띄어쓰기 사용 금지
+• 매번 다른 내용으로 여러 번 게시
+• 같은 글 반복·복사 붙여넣기·인용 게시 금지
+• 다른 참여글에 하트·리트윗
+
+🏷 해시태그 및 실트 생성기는 총공 시작 전 별도 공지를 통해 공개됩니다
+
+⚠️ 해시태그 공개 후에도 총공 시작 전까지 절대 사용하지 말아주세요!
+
+📌 실시간 트렌드 진입 여부에 따라 해시태그가 변경될 수 있으니 총공 중에도 음원총공팀의 공지를 확인해 주세요!
+
+천 일 동안 우리의 일상을 물들여 준 리센느에게
+이번엔 리마인이 온 세상을 리센느로 물들여 줄 차례입니다 🤍
+
+리마인 여러분의 많은 관심과 참여 부탁드립니다!
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2026-12-19 09:03)
+📢 데뷔 1000일 지하철 광고 기간 변경 공지
+
+🚇 지하철 역사 전광판 광고
+🗓 2026/12/18(금) ~ 12/31(목)
+📍 3호선 신사역 역사 내 2번 출구 방면 B13전광판
+
+게시 기간이 변경되었습니다! 방문 전 꼭 확인 해 주시기 바랍니다🙏🏻
+
+#RESCENE #리센느
+#원이 #리브 #미나미 #메이 #제나
+<p><a href="https://pbs.twimg.com/media/HZx6AyobcAAJALz.jpg?name=orig"><img src="https://pbs.twimg.com/media/HZx6AyobcAAJALz.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2026-12-19 09:03)
+이제 iOS 이용자도 투표권 획득이 가능합니다💪🏻
+
+많은 참여 부탁드립니다
+<p><a href="https://pbs.twimg.com/media/HZzzKY8a0AAYSpX.jpg?name=orig"><img src="https://pbs.twimg.com/media/HZzzKY8a0AAYSpX.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2026-12-19 09:03)
+📢 리센느 데뷔 1000일 광고 모금 정산 발송 안내
+
+📨폼에 알려주신 이메일로 정산 내역 발송하였습니다
+
+혹시 메일이 누락되었거나 폼을 미처 작성하지 못하신 모금 참여자 분들은
+음원총공팀 카카오채널 
+🔗http://pf.kakao.com/_WxcxowX 
+로 문의주시면 다시 보내 드리도록 하겠습니다!
+
+참여해 주신 리마인 여러분, 예쁜 메시지를 남겨 주신 리마인 여러분 모두 감사 드립니다! 🥰
+<p><a href="https://pbs.twimg.com/media/HZ4Gm1eacAEwXm1.jpg?name=orig"><img src="https://pbs.twimg.com/media/HZ4Gm1eacAEwXm1.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2026-12-19 09:03)
+📌 투표앱 재화 수집 방법 안내
+<p><a href="https://pbs.twimg.com/media/HZynPeNbsAA-gzy.jpg?name=orig"><img src="https://pbs.twimg.com/media/HZynPeNbsAA-gzy.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+<p><a href="https://pbs.twimg.com/media/HZynQJebQAAvacw.jpg?name=orig"><img src="https://pbs.twimg.com/media/HZynQJebQAAvacw.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+<p><a href="https://pbs.twimg.com/media/HZynQ2DaMAAzivN.jpg?name=orig"><img src="https://pbs.twimg.com/media/HZynQ2DaMAAzivN.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2026-12-19 09:03)
+오늘 게시 완료되었습니다❣️
+<p><a href="https://pbs.twimg.com/media/HZyluHybMAASJYR.jpg?name=orig"><img src="https://pbs.twimg.com/media/HZyluHybMAASJYR.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
