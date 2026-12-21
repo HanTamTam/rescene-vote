@@ -5019,3 +5019,215 @@ S2U ❤️ Hearts2Hearts @Hearts2Hearts
 
 #RESCENE #리센느
 #원이 #리브 #미나미 #메이 #제나
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2026-12-20 17:30)
+🚨🚨 인기상 투표 금지 🚨🚨
+
+현재 인기상에 잘못 투표하고 있는 리마인이 많아서 화력 손실이 너무 큽니다!!
+
+인기상은 1위만 수상 가능하고 투표 100퍼센트로 받을 수 있어 인기상에만 집중하는 팬덤들이 있기 때문에 때문에 우리가 받을 가능성이 희박합니다!!
+
+두마리 토끼를 잡으려다 다 놓치는 일이 일어나지 않도록 본상 1차로 투표 화력을 집중 해 주시고, 주변에 혹시 이 내용에 대해 잘 모르시는 리마인을 발견하시면 해당 내용 알려 주시기 바랍니다🙏🏻
+
+#RESCENE #리센느 #원이 #리브 #미나미 #메이 #제나
+<p><a href="https://pbs.twimg.com/media/HZ8gNi_bEAAuKQb.jpg?name=orig"><img src="https://pbs.twimg.com/media/HZ8gNi_bEAAuKQb.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+<p><a href="https://pbs.twimg.com/media/HZ8gN9fbsAAtQ3c.jpg?name=orig"><img src="https://pbs.twimg.com/media/HZ8gN9fbsAAtQ3c.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+<p><a href="https://pbs.twimg.com/media/HZ8gORdbgAA3YMo.jpg?name=orig"><img src="https://pbs.twimg.com/media/HZ8gORdbgAA3YMo.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2026-12-20 17:30)
+🎉 리센느 데뷔 1000일 기념 실트 총공 1·2위 달성!
+
+리마인 여러분의 뜨거운 화력으로 국문·영문 해시태그 모두 대한민국 실시간 트렌드 1·2위를 달성했습니다!👏🏻
+
+🥇 #리센느_천일간_온세상을물들여
+🥈 #BLOOM_ON_RESCENE
+
+함께해 주신 모든 리마인 여러분께 진심으로 감사드립니다🩷
+
+지금부터는 두 해시태그와 함께 리센느에게 전하고 싶었던 편지, 소중한 추억이 담긴 사진과 영상 등을 자유롭게 올려주세요!
+
+천 일 동안 우리의 세상을 물들여 준 리센느에게, 오늘 하루만큼은 리마인의 사랑으로 온 세상을 물들여 주세요💐
+
+리센느의 데뷔 1000일을 진심으로 축하합니다🤍
+<p><a href="https://pbs.twimg.com/media/HZ-2An3aMAEo-_8.jpg?name=orig"><img src="https://pbs.twimg.com/media/HZ-2An3aMAEo-_8.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+<p><a href="https://pbs.twimg.com/media/HZ-2A30aAAAQLzh.jpg?name=orig"><img src="https://pbs.twimg.com/media/HZ-2A30aAAAQLzh.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2026-12-20 17:30)
+🚨 실트 총공 해시태그 변경 안내
+
+리마인 여러분의 화력으로 국문 해시태그가 대한민국 실시간 트렌드 1위를 달성했습니다!🎉
+
+영문 해시태그의 실트 진입을 위해 지금부터 영문 해시태그 및 국문·영문 작성 순서를 변경합니다!
+
+🏷 [변경 후 총공 해시태그]
+
+#BLOOM_ON_RESCENE
+#리센느_천일간_온세상을물들여
+
+✅ 영문 해시태그 변경
+✅ 국문 해시태그 기존 유지
+✅ 영문 → 국문 순서로 작성
+
+실트 생성기를 이용하시는 분들은 반드시 새로고침 후 참여 부탁드립니다!
+
+🔗 https://rescene.stream/apps/trending-tweets
+
+두 해시태그 모두 실트에 오를 수 있도록 다시 한번 화력 집중 부탁드립니다🔥
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2026-12-20 17:30)
+📢 리센느 데뷔 1000일 기념
+X(구 트위터) 실트 총공이 잠시 후 시작됩니다!
+
+⏰ 12월 20일(일) 21:00~22:00
+
+🏷 [총공 해시태그]
+#리센느_천일간_온세상을물들여
+#ThousandScenesWithRESCENE
+
+⚠️ 21:00 정각 전에는 절대 사용하지 말아주세요!
+
+✅ 참여 방법
+• 두 해시태그를 모두 넣고 앞뒤로 10자 이상의 문구 작성
+• 사진·영상·이모티콘·특수문자·숫자·띄어쓰기 사용 금지
+• 서로 다른 내용으로 여러 번 게시
+• 다른 참여글 재게시 및 마음찍기
+• 같은 글 반복 게시·복사 붙여넣기·인용 게시 금지
+
+간편하게 참여하실 수 있도록 실트 문구 생성기도 준비되어 있습니다!
+
+🔗 https://rescene.stream/apps/trending-tweets
+
+📌 실트 진입 여부에 따라 해시태그가 변경될 수 있으니 총공 중에도 추가 공지를 확인해 주세요!
+
+천 일 동안 우리의 일상을 물들여 준 리센느에게
+이번엔 리마인이 온 세상을 리센느로 물들여 줄 차례입니🤍
+
+리마인 여러분의 많은 참여 부탁드립니다!
+<p><a href="https://pbs.twimg.com/media/HZ-ux0DbQAAQal4.png?name=orig"><img src="https://pbs.twimg.com/media/HZ-ux0DbQAAQal4.png?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+<p><a href="https://pbs.twimg.com/media/HZ-ux0CaMAAVfWt.png?name=orig"><img src="https://pbs.twimg.com/media/HZ-ux0CaMAAVfWt.png?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2026-12-20 17:30)
+📢 리센느 데뷔 1000일 실트 총공 1시간 30분 전
+
+오늘 오후 9시, 리센느의 데뷔 1000일을 축하하는 실시간 트렌드 총공이 진행됩니다!
+
+⏰ 12/20(일) 21:00 KST 시작
+
+✅ 참여 전 확인 사항
+
+• 리센느 공식계정 및 음원총공팀 계정 팔로우
+• 프로필 사진 및 헤더 설정
+• 공개 계정 여부 확인
+• 팔로워·팔로잉 각 10명 이상 권장
+• 본인 게시글 검색 노출 여부 확인
+
+🏷 해시태그 및 실트 생성기 링크는 20:45에 공개됩니다
+
+⚠️ 총공 시작 전까지 해시태그 사용은 자제해 주세요!
+리센느와 함께 맞이하는 천 번째 날,
+리마인 여러분의 축하로 가득 채워주세요🩷
+
+#RESCENE #리센느
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2026-12-20 17:30)
+📢 리센느 데뷔 1000일 기념 영상 공개
+
+12월 20일, 리센느가 데뷔 1000일을 맞이했습니다💗
+
+지난 1000일간 리센느가 그려온 소중한 장면들과 리마인의 축하하는 마음을 담아 음원총공팀에서 기념 영상을 제작했습니다
+
+택시쉘터 광고 하단 QR코드를 통해서도 시청하실 수 있습니다!
+
+많은 분들이 함께 시청하시고 리센느의 데뷔 1000일을 축하해 주세요🫶🏻
+
+🎬 https://youtu.be/8FDyX-ib1_s
+
+#RESCENE #리센느 #원이 #리브 #미나미 #메이 #제나
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2026-12-20 17:30)
+📢 리센느 데뷔 1000일 기념 실트 총공 사전 안내
+
+리센느와 리마인이 함께 써 내려온 천 개의 장면, 그 특별한 하루를 기념하기 위해 X 실시간 트렌드 총공을 진행합니다 💐
+
+🗓 12월 20일 (일) 21:00 (KST)
+
+✅ 사전 준비 사항
+
+• X(구 트위터) 계정 미리 생성하기
+• 비공개 계정은 공개 계정으로 전환하기
+• 이메일 인증 및 프로필 설정하기
+• 게시글 작성, 좋아요, 리트윗 등 미리 활동하기
+• 본인의 게시글이 X 검색 결과에 정상적으로 노출되는지 확인하기
+
+✅ 총공 참여 방법
+
+• 두 해시태그를 모두 넣고 앞뒤로 10자 이상 작성
+• 사진·영상·이모티콘·특수문자·숫자·띄어쓰기 사용 금지
+• 매번 다른 내용으로 여러 번 게시
+• 같은 글 반복·복사 붙여넣기·인용 게시 금지
+• 다른 참여글에 하트·리트윗
+
+🏷 해시태그 및 실트 생성기는 총공 시작 전 별도 공지를 통해 공개됩니다
+
+⚠️ 해시태그 공개 후에도 총공 시작 전까지 절대 사용하지 말아주세요!
+
+📌 실시간 트렌드 진입 여부에 따라 해시태그가 변경될 수 있으니 총공 중에도 음원총공팀의 공지를 확인해 주세요!
+
+천 일 동안 우리의 일상을 물들여 준 리센느에게
+이번엔 리마인이 온 세상을 리센느로 물들여 줄 차례입니다 🤍
+
+리마인 여러분의 많은 관심과 참여 부탁드립니다!
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2026-12-20 17:30)
+[#RE_MEMBER 📸]
+
+261219
+📍#놀면뭐하니 
+
+#MINAMI #미나미 #ミナミ
+#RESCENE #리센느 #リセンヌ
+<p><a href="https://pbs.twimg.com/media/HZ5UTx_b0AABxIl.jpg?name=orig"><img src="https://pbs.twimg.com/media/HZ5UTx_b0AABxIl.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2026-12-20 17:30)
+📢 미나미 〈날 위한 이별〉 음원 발매 안내
+
+오늘 오후 6시, 미나미가 참여한 〈'95 MBC 서울가요제 본선 Side B〉 음원이 발매되었습니다!
+
+🎧 날 위한 이별 - 미나미 of RESCENE 🍈 멜론 링크
+
+리마인 여러분의 많은 감상과 곡 좋아요(💚) 부탁드립니다!
+
+잠시 후 오후 6시 30분, MBC 〈놀면 뭐하니?〉에서 미나미의 무대도 함께 만나보세요 🩷
+
+#리센느 #RESCENE #미나미 #MINAMI
+<p><a href="https://pbs.twimg.com/media/HZ5AhRpbEAA5l_c.jpg?name=orig"><img src="https://pbs.twimg.com/media/HZ5AhRpbEAA5l_c.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2026-12-20 17:30)
+📢 데뷔 1000일 지하철 광고 기간 변경 공지
+
+🚇 지하철 역사 전광판 광고
+🗓 2026/12/18(금) ~ 12/31(목)
+📍 3호선 신사역 역사 내 2번 출구 방면 B13전광판
+
+게시 기간이 변경되었습니다! 방문 전 꼭 확인 해 주시기 바랍니다🙏🏻
+
+#RESCENE #리센느
+#원이 #리브 #미나미 #메이 #제나
+<p><a href="https://pbs.twimg.com/media/HZx6AyobcAAJALz.jpg?name=orig"><img src="https://pbs.twimg.com/media/HZx6AyobcAAJALz.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2026-12-20 17:30)
+이제 iOS 이용자도 투표권 획득이 가능합니다💪🏻
+
+많은 참여 부탁드립니다
+<p><a href="https://pbs.twimg.com/media/HZzzKY8a0AAYSpX.jpg?name=orig"><img src="https://pbs.twimg.com/media/HZzzKY8a0AAYSpX.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
