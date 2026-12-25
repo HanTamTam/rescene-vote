@@ -5231,3 +5231,74 @@ X(구 트위터) 실트 총공이 잠시 후 시작됩니다!
 
 많은 참여 부탁드립니다
 <p><a href="https://pbs.twimg.com/media/HZzzKY8a0AAYSpX.jpg?name=orig"><img src="https://pbs.twimg.com/media/HZzzKY8a0AAYSpX.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2026-12-25 10:18)
+📢 핏더팬 시즌그리팅 공동구매 입고 안내
+
+안녕하세요, 리센느 음원총공팀입니다💗
+
+기다려 주신 핏더팬 음반사 시즌그리팅 공동구매 물량이 정상적으로 무사히 입고되었음을 안내드립니다!
+
+현재 입고가 완료된 물량은 순차적으로 발송될 예정이며, 배송이 진행되는 대로 받아보실 수 있도록 준비하겠습니다.
+
+오랜 시간 기다려 주신 모든 리마인님들께 감사드리며, 안전하게 받아보실 수 있도록 끝까지 꼼꼼히 확인하겠습니다. 🫶
+
+감사합니다! 💕
+<p><a href="https://pbs.twimg.com/media/HaRyTN-aoAAJbBi.jpg?name=orig"><img src="https://pbs.twimg.com/media/HaRyTN-aoAAJbBi.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+<p><a href="https://pbs.twimg.com/media/HaRyTN_akAA6MLO.jpg?name=orig"><img src="https://pbs.twimg.com/media/HaRyTN_akAA6MLO.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+<p><a href="https://pbs.twimg.com/media/HaRyTOAagAE4eNe.jpg?name=orig"><img src="https://pbs.twimg.com/media/HaRyTOAagAE4eNe.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+<p><a href="https://pbs.twimg.com/media/HaRyTOAagAAVMHh.jpg?name=orig"><img src="https://pbs.twimg.com/media/HaRyTOAagAAVMHh.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+<p><a href="https://pbs.twimg.com/media/HaRyTOCaUAAubW8.jpg?name=orig"><img src="https://pbs.twimg.com/media/HaRyTOCaUAAubW8.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2026-12-25 10:18)
+📢 각종 투표 참여 및 유료 결제 관련 안내
+
+안녕하세요, 리센느 음원총공팀입니다. 최근 각종 시상식 및 투표 앱에서 진행되는 투표와 관련하여 리마인분들께 당부드리고 싶은 말씀이 있어 공지드립니다
+
+리센느에게 하나라도 더 많은 상을 선물하고 싶고, 어디에서든 1위라는 자리에 리센느의 이름을 올려주고 싶은 리마인분들의 마음을 누구보다 잘 알고 있습니다. 저희 음원총공팀 역시 같은 마음으로 활동하고 있습니다. 다만, 리센느가 후보에 올랐다고 해서 모든 투표에 참여해야 하는 것은 아닙니다
+
+앞으로도 음원총공팀에서는 팬 투표 100%로 수상이 결정되며 유료 재화를 통해 무제한 투표가 가능한 시상식 및 각종 투표에 대해서는 참여를 독려하지 않을 예정입니다 (단, 1일 투표 횟수가 제한되어 있는 무료 투표 등은 별도로 검토하여 안내드릴 예정입니다)
+
+최근 팬들의 응원하는 마음과 팬덤 간의 경쟁 심리를 이용하여 과도한 결제를 유도하는 투표들이 늘어나고 있습니다. 실시간으로 변동되는 순위와 표 차이를 지켜보며 처음에는 무료로, 이후에는 소액의 결제로 시작했던 투표가 경쟁이 과열됨에 따라 걷잡을 수 없이 커지는 경우가 많습니다. 막대한 시간과 비용을 들여 1위를 하더라도 시상식의 공신력과 인지도, 수상에 따른 홍보 효과 및 혜택이 그에 미치지 못하는 경우도 적지 않습니다
+
+음원총공팀에서는 시상식의 공신력과 규모, 평가 기준, 수상 가능성, 투표 방식, 투입되는 비용 대비 기대 효과 등을 종합적으로 고려하여 리센느에게 실질적인 도움이 되는 투표를 선별하고 있습니다. 관련 공지가 올라오지 않는다고 해서 해당 투표의 존재를 모르거나 관심을 두지 않는 것이 아님을 알아주셨으면 합니다
+
+이에 리마인분들께 아래 사항을 당부드립니다
+
+❌ 음원총공팀의 별도 안내가 없는 투표에는 가급적 유료 결제를 삼가주세요
+❌ 무분별한 투표 참여 및 재화 소진을 자제해주세요
+❌ 각종 커뮤니티, SNS, 오픈채팅방, 뮤직웨이브 등에서 음원총공팀이 독려하지 않는 투표의 참여를 유도하거나 경쟁 여론을 조성하는 행동은 자제해주세요
+
+개인적으로 투표에 참여하시는 것은 자유이며, 음원총공팀에서 개인의 팬 활동을 제한하거나 통제하고자 하는 의도는 없습니다. 다만 개인의 선택으로 시작한 투표가 지속적인 순위 및 표 차이 공유, 결제 인증, 역전 독려 등을 통해 다른 리마인분들에게까지 참여를 종용하는 분위기로 이어질 수 있다는 점을 꼭 생각해 주셨으면 합니다
+
+특히 리센느를 통해 처음으로 아이돌 팬 활동을 시작하신 분들이 많습니다. 누군가에게는 경제적 여유가 있어 가벼운 마음으로 참여하는 투표일지라도, 누군가에게는 '다들 이렇게까지 하는데 나만 가만히 있어도 되는 걸까', '내가 조금만 더 보태면 아이들이 1위를 할 수 있지 않을까' 하는 부담으로 다가올 수 있습니다. 이러한 분위기 속에서 본인의 여력을 넘어서는 지출을 하게 되거나, 투표에 참여하지 않는다는 이유로 죄책감을 느끼는 일은 없었으면 합니다. 아울러 투표 참여를 만류하거나 그 필요성에 의문을 제기하는 분들을 향한 비난 역시 삼가주시길 부탁드립니다
+
+모든 투표에서 1위를 해야 하는 것도, 모든 투표에 리마인이 참여해야 하는 것도 아닙니다
+
+리마인분들의 시간과 비용, 그리고 화력은 한정되어 있습니다. 당장의 순위 경쟁에 이를 소진하기보다는 앞으로 있을 컴백과 음악방송, 주요 시상식 등 정말 우리의 화력이 필요한 순간을 위해 아껴두셨으면 합니다. 그 돈으로 앨범을 한 장 더 구매하셔도 좋고, 좋아하는 굿즈를 구매하셔도 좋고, 콘서트에서 리센느를 한 번 더 만나셔도 좋습니다. 물론 리마인분들 스스로를 위해 사용하셔도 좋습니다
+
+저희가 가장 우려하는 것은 리센느를 좋아하는 마음으로 시작한 팬 활동이 과도한 지출과 반복되는 순위 경쟁으로 인해 부담이 되고, 그만큼의 시간과 비용을 들였음에도 기대했던 결과를 얻지 못하는 일이 반복되면서 결국 응원하는 일 자체에 지쳐버리는 것입니다. 리센느에게 상 하나를 더 안겨주는 일도 참 기쁘고 소중한 일이지만, 그 과정에서 함께 응원하던 리마인 한 분을 잃는 일은 없었으면 합니다
+
+앞으로 우리가 리센느와 함께할 날들이 아직 많이 남아 있습니다. 각자의 자리에서, 각자의 여력이 닿는 만큼, 무리하지 않고 오래오래 즐겁게 리센느를 응원했으면 좋겠습니다
+
+감사합니다🩷
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2026-12-25 10:18)
+📌 투표앱 재화 수집 방법 안내
+<p><a href="https://pbs.twimg.com/media/HZynPeNbsAA-gzy.jpg?name=orig"><img src="https://pbs.twimg.com/media/HZynPeNbsAA-gzy.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+<p><a href="https://pbs.twimg.com/media/HZynQJebQAAvacw.jpg?name=orig"><img src="https://pbs.twimg.com/media/HZynQJebQAAvacw.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+<p><a href="https://pbs.twimg.com/media/HZynQ2DaMAAzivN.jpg?name=orig"><img src="https://pbs.twimg.com/media/HZynQ2DaMAAzivN.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2026-12-25 10:18)
+✨ 리센느 데뷔 1000일 축하 
+택시 쉘터 광고 사진 전해드립니다
+<p><a href="https://pbs.twimg.com/media/HaDYibfbsAA6kLK.jpg?name=orig"><img src="https://pbs.twimg.com/media/HaDYibfbsAA6kLK.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+<p><a href="https://pbs.twimg.com/media/HaDYjCYacAEpC1M.jpg?name=orig"><img src="https://pbs.twimg.com/media/HaDYjCYacAEpC1M.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+<p><a href="https://pbs.twimg.com/media/HaDYjkQbYAEjlhO.jpg?name=orig"><img src="https://pbs.twimg.com/media/HaDYjkQbYAEjlhO.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+<p><a href="https://pbs.twimg.com/media/HaDYkHIbMAAvsq4.jpg?name=orig"><img src="https://pbs.twimg.com/media/HaDYkHIbMAAvsq4.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+<p><a href="https://pbs.twimg.com/media/HaDYkxSbIAAwOJy.jpg?name=orig"><img src="https://pbs.twimg.com/media/HaDYkxSbIAAwOJy.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+<p><a href="https://pbs.twimg.com/media/HaDYlXraoAEXICb.jpg?name=orig"><img src="https://pbs.twimg.com/media/HaDYlXraoAEXICb.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
