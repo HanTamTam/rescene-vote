@@ -5302,3 +5302,76 @@ X(구 트위터) 실트 총공이 잠시 후 시작됩니다!
 <p><a href="https://pbs.twimg.com/media/HaDYkHIbMAAvsq4.jpg?name=orig"><img src="https://pbs.twimg.com/media/HaDYkHIbMAAvsq4.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
 <p><a href="https://pbs.twimg.com/media/HaDYkxSbIAAwOJy.jpg?name=orig"><img src="https://pbs.twimg.com/media/HaDYkxSbIAAwOJy.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
 <p><a href="https://pbs.twimg.com/media/HaDYlXraoAEXICb.jpg?name=orig"><img src="https://pbs.twimg.com/media/HaDYlXraoAEXICb.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2026-12-31 20:15)
+📌 투표권 가이드
+<p><a href="https://pbs.twimg.com/media/Ha1TwZDbgAAyrD6.jpg?name=orig"><img src="https://pbs.twimg.com/media/Ha1TwZDbgAAyrD6.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+<p><a href="https://pbs.twimg.com/media/Ha1Tw8PbUAAbKan.jpg?name=orig"><img src="https://pbs.twimg.com/media/Ha1Tw8PbUAAbKan.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+<p><a href="https://pbs.twimg.com/media/Ha1Txg2boAAfSZV.jpg?name=orig"><img src="https://pbs.twimg.com/media/Ha1Txg2boAAfSZV.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2026-12-31 20:15)
+🏆HMA 본상 TOP 10 1차 투표 종료
+
+➖ 종합 3위 - 9.94% (1위와의 차이 4
+48%)
+
+ 1차 투표에 참여 해 주신 리마인 여러분들께 감사드립니다🙇🏻‍♂️
+
+📌최종 점수에 60% 반영되는 2차 투표는 오늘(31일) 오전 11시에 다시 시작됩니다.
+
+1차 투표와 동일하게 
+후즈팬 / 엠넷플러스 / 쿠궁 세 곳의 플랫폼에서 참여하실 수 있습니다
+
+최종 종합 투표 결과가 시상 점수에 30% 반영되는 큰 비중을 차지하는 만큼 마지막까지 많은 참여 부탁드립니다🫶🏻
+
+#RESCENE #리센느
+#원이 #리브 #미나미 #메이 #제나
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2026-12-31 20:15)
+🏆2026 MBC 방송연예대상
+
+안녕하세요 리센느 음원총공팀입니다
+
+2026 MBC 방송연예대상에서 리센느가 여자 신인상을, 원이가 베스트 커플상을 수상하였습니다🎉
+
+미나미는 MC로, 원이는 1부 시상자로 시상식을 빛내주며 올 한 해 다양한 분야에서 활약해 온 리센느의 모습을 한자리에서 만나볼 수 있었습니다
+
+특히 〈나의 연수 아저씨〉에서 시작된 세 사람의 인연이 〈전지적 참견 시점〉을 거쳐 연말 시상식에서 나란히 트로피를 드는 순간까지 이어져 더욱 뜻깊었습니다
+
+그 여정에 소중한 상을 선물해 주고자 바쁜 연말에도 베스트 커플상 투표에 함께해 주신 모든 리마인분들께 진심으로 감사드립니다. 여러분께서 모아주신 한 표 한 표 덕분에 올해의 끝자락에 또 하나의 행복한 추억을 남길 수 있었습니다
+
+리센느의 여자 신인상과 원이의 베스트 커플상 수상을 진심으로 축하합니다💐
+
+리마인 여러분, 이번 투표도 정말 고생 많으셨습니다🤍
+<p><a href="https://pbs.twimg.com/media/HauGChYbcAQouCG.jpg?name=orig"><img src="https://pbs.twimg.com/media/HauGChYbcAQouCG.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+<p><a href="https://pbs.twimg.com/media/HauGC43bUAApZhV.jpg?name=orig"><img src="https://pbs.twimg.com/media/HauGC43bUAApZhV.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+<p><a href="https://pbs.twimg.com/media/HauGDLza4AAtApT.jpg?name=orig"><img src="https://pbs.twimg.com/media/HauGDLza4AAtApT.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+<p><a href="https://pbs.twimg.com/media/HauGDjZagAAUUVW.jpg?name=orig"><img src="https://pbs.twimg.com/media/HauGDjZagAAUUVW.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2026-12-31 20:15)
+💜#2026MBC방송연예대상💜 3MC 포토(2부)📸
+
+#장도연 #전현무 #미나미 #리센느 #RESCENE
+
+#MBC방송연예대상 #MBC연예대상 #연예대상 #MBC
+ⓒ MBC&iMBC 무단 전재, 재배포 및 이용(AI학습 포함)금지
+<p><a href="https://pbs.twimg.com/media/Hatw254boAACwQ5.jpg?name=orig"><img src="https://pbs.twimg.com/media/Hatw254boAACwQ5.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2026-12-31 20:15)
+📢 MBC방송 연예 대상
+
+시청자가 뽑은 올해의 예능 프로그램상
+
+📌 지금 바로 #0500 으로
+
+전지적 참견 시점 
+
+보내주세요❣️
+
+#리센느 #RESCENE
+<p><a href="https://pbs.twimg.com/media/HatMdSIbQAAT_rs.jpg?name=orig"><img src="https://pbs.twimg.com/media/HatMdSIbQAAT_rs.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
