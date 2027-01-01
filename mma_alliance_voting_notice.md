@@ -5302,3 +5302,117 @@ X(구 트위터) 실트 총공이 잠시 후 시작됩니다!
 <p><a href="https://pbs.twimg.com/media/HaDYkHIbMAAvsq4.jpg?name=orig"><img src="https://pbs.twimg.com/media/HaDYkHIbMAAvsq4.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
 <p><a href="https://pbs.twimg.com/media/HaDYkxSbIAAwOJy.jpg?name=orig"><img src="https://pbs.twimg.com/media/HaDYkxSbIAAwOJy.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
 <p><a href="https://pbs.twimg.com/media/HaDYlXraoAEXICb.jpg?name=orig"><img src="https://pbs.twimg.com/media/HaDYlXraoAEXICb.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2027-01-01 20:32)
+📢리센느 커스텀 인이어 서포트 진행 상황 안내
+
+안녕하세요, 리센느 음원총공팀입니다
+
+커스텀 인이어 서포트와 관련하여 많은 분께서 궁금해하실 현재 진행 상황을 안내드립니다
+
+🎧리브 커스텀 인이어 제작이 완료되어 음원총공팀에서 수령하였으며, 현재 소속사와 전달 일정을 조율 중입니다
+
+🎧제나 & 미나미 연말 각종 시상식과 가요제, 특별 무대 준비 등으로 멤버들의 바쁜 일정이 연이어 이어지면서 청음 및 귓본 채취 일정 조율에 다소 시간이 소요되고 있습니다
+
+멤버들이 충분한 여유를 가지고 참여할 수 있도록 일정을 조율하고 있으니 조금만 더 기다려 주시면 감사하겠습니다
+
+오랜 시간 믿고 기다려 주시는 리마인 여러분께 진심으로 감사드리며, 보내주신 소중한 마음이 멤버들에게 온전히 닿을 수 있도록 마지막까지 최선을 다하겠습니다
+
+추후 진행 상황은 별도 공지를 통해 안내드리겠습니다
+
+감사합니다🤍
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2027-01-01 20:32)
+✨ HAPPY NEW YEAR 2027 ✨
+
+안녕하세요, 리센느 음원총공팀입니다
+
+2027년, 새로운 한 해가 밝았습니다! 
+
+지난 한 해 리센느의 음악을 사랑하는 마음으로 음원총공팀과 함께해 주신 리마인 여러분께 진심으로 감사드립니다
+
+저마다의 방식으로 응원에 담아 주신 마음을 소중히 간직하고, 
+올해도 리센느의 향기가 더 많은 분들께 닿을 수 있도록 여러분과 함께 꾸준히 걷겠습니다
+
+올해는 리센느에게도, 팬 여러분에게도 오래도록 기억에 남을 더욱 뜻깊은 한 해가 돼기를 소망합니다 🤍
+
+2027년에도 우리의 플레이리스트는 리센느와 함께! 🎧
+
+새해 복 많이 받으세요🙇🏻‍♂️🙇🏻‍♀️🙇🏻
+
+— 리센느 음원총공팀 드림
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2027-01-01 20:32)
+📌 투표권 가이드
+<p><a href="https://pbs.twimg.com/media/Ha1TwZDbgAAyrD6.jpg?name=orig"><img src="https://pbs.twimg.com/media/Ha1TwZDbgAAyrD6.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+<p><a href="https://pbs.twimg.com/media/Ha1Tw8PbUAAbKan.jpg?name=orig"><img src="https://pbs.twimg.com/media/Ha1Tw8PbUAAbKan.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+<p><a href="https://pbs.twimg.com/media/Ha1Txg2boAAfSZV.jpg?name=orig"><img src="https://pbs.twimg.com/media/Ha1Txg2boAAfSZV.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2027-01-01 20:32)
+🏆HMA 본상 TOP 10 1차 투표 종료
+
+➖ 종합 3위 - 9.94% (1위와의 차이 4
+48%)
+
+ 1차 투표에 참여 해 주신 리마인 여러분들께 감사드립니다🙇🏻‍♂️
+
+📌최종 점수에 60% 반영되는 2차 투표는 오늘(31일) 오전 11시에 다시 시작됩니다.
+
+1차 투표와 동일하게 
+후즈팬 / 엠넷플러스 / 쿠궁 세 곳의 플랫폼에서 참여하실 수 있습니다
+
+최종 종합 투표 결과가 시상 점수에 30% 반영되는 큰 비중을 차지하는 만큼 마지막까지 많은 참여 부탁드립니다🫶🏻
+
+#RESCENE #리센느
+#원이 #리브 #미나미 #메이 #제나
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2027-01-01 20:32)
+🏆2026 MBC 방송연예대상
+
+안녕하세요 리센느 음원총공팀입니다
+
+2026 MBC 방송연예대상에서 리센느가 여자 신인상을, 원이가 베스트 커플상을 수상하였습니다🎉
+
+미나미는 MC로, 원이는 1부 시상자로 시상식을 빛내주며 올 한 해 다양한 분야에서 활약해 온 리센느의 모습을 한자리에서 만나볼 수 있었습니다
+
+특히 〈나의 연수 아저씨〉에서 시작된 세 사람의 인연이 〈전지적 참견 시점〉을 거쳐 연말 시상식에서 나란히 트로피를 드는 순간까지 이어져 더욱 뜻깊었습니다
+
+그 여정에 소중한 상을 선물해 주고자 바쁜 연말에도 베스트 커플상 투표에 함께해 주신 모든 리마인분들께 진심으로 감사드립니다. 여러분께서 모아주신 한 표 한 표 덕분에 올해의 끝자락에 또 하나의 행복한 추억을 남길 수 있었습니다
+
+리센느의 여자 신인상과 원이의 베스트 커플상 수상을 진심으로 축하합니다💐
+
+리마인 여러분, 이번 투표도 정말 고생 많으셨습니다🤍
+<p><a href="https://pbs.twimg.com/media/HauGChYbcAQouCG.jpg?name=orig"><img src="https://pbs.twimg.com/media/HauGChYbcAQouCG.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+<p><a href="https://pbs.twimg.com/media/HauGC43bUAApZhV.jpg?name=orig"><img src="https://pbs.twimg.com/media/HauGC43bUAApZhV.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+<p><a href="https://pbs.twimg.com/media/HauGDLza4AAtApT.jpg?name=orig"><img src="https://pbs.twimg.com/media/HauGDLza4AAtApT.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+<p><a href="https://pbs.twimg.com/media/HauGDjZagAAUUVW.jpg?name=orig"><img src="https://pbs.twimg.com/media/HauGDjZagAAUUVW.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2027-01-01 20:32)
+💜#2026MBC방송연예대상💜 3MC 포토(2부)📸
+
+#장도연 #전현무 #미나미 #리센느 #RESCENE
+
+#MBC방송연예대상 #MBC연예대상 #연예대상 #MBC
+ⓒ MBC&iMBC 무단 전재, 재배포 및 이용(AI학습 포함)금지
+<p><a href="https://pbs.twimg.com/media/Hatw254boAACwQ5.jpg?name=orig"><img src="https://pbs.twimg.com/media/Hatw254boAACwQ5.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
+
+
+### 📢 [X(@ResceneStream) 트윗 피드] (2027-01-01 20:32)
+📢 MBC방송 연예 대상
+
+시청자가 뽑은 올해의 예능 프로그램상
+
+📌 지금 바로 #0500 으로
+
+전지적 참견 시점 
+
+보내주세요❣️
+
+#리센느 #RESCENE
+<p><a href="https://pbs.twimg.com/media/HatMdSIbQAAT_rs.jpg?name=orig"><img src="https://pbs.twimg.com/media/HatMdSIbQAAT_rs.jpg?name=orig" alt="공지 이미지" style="max-width:100%;" /></a></p>
